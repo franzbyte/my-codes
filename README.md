@@ -1,2 +1,3 @@
-# my-codes
-my random codes
+# my-projects
+
+Just random projects and codes
